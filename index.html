@@ -1,354 +1,360 @@
 <!DOCTYPE html>
-<html lang="es" data-bs-theme="dark">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DarckCar</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="icon" type="image/x-icon" href="img/favicon.png">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarckCar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            DEFAULT: '#1a1a1a',
+                            light: '#2d2d2d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-
-<body class="bg-black text-white">
-
-  <div class="container-fluid">
-    <div class="row flex-nowrap">
-      <!-- Barra lateral -->
-      <div class="col-auto col-md-3 col-xl-2 px-sm-2 px-0 bg-dark border-end border-danger border-3 min-vh-100">
-        <div class="d-flex flex-column align-items-center align-items-sm-start px-3 pt-2 text-white min-vh-100">
-          <a href="/" class="d-flex align-items-center pb-3 mb-md-0 me-md-auto text-white text-decoration-none">
-            <h2 class="fs-4 d-none d-sm-inline text-danger fw-bold mt-3">DarckCar</h2>
-          </a>
-          <ul class="nav nav-pills flex-column mb-sm-auto mb-0 align-items-center align-items-sm-start w-100" id="menu">
-            <li class="nav-item w-100">
-              <a href="#" class="nav-link active bg-danger text-white align-middle px-0 px-sm-3">
-                <i class="fs-4 bi-house"></i> <span class="ms-1 d-none d-sm-inline">Inicio</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-speedometer2"></i> <span class="ms-1 d-none d-sm-inline">Vehículos</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-car-front"></i> <span class="ms-1 d-none d-sm-inline">Seminuevos</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-shop"></i> <span class="ms-1 d-none d-sm-inline">Concesionarios</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-tools"></i> <span class="ms-1 d-none d-sm-inline">Servicios</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-journal-text"></i> <span class="ms-1 d-none d-sm-inline">Historias</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-2">
-              <a href="#formulario-compra" class="nav-link text-white px-0 px-sm-3 align-middle">
-                <i class="fs-4 bi-file-earmark-text"></i> <span class="ms-1 d-none d-sm-inline">Formulario</span>
-              </a>
-            </li>
-            <li class="nav-item w-100 mt-4">
-              <a href="#" class="nav-link bg-white text-danger fw-bold text-center px-0 px-sm-3">
-                <i class="fs-4 bi-calculator"></i> <span class="ms-1 d-none d-sm-inline">Cotizador Virtual</span>
-              </a>
-            </li>
-          </ul>
+<body class="bg-black text-white dark">
+    <div class="flex min-h-screen">
+        <!-- Barra lateral -->
+        <div class="w-64 bg-dark border-r-4 border-red-600 min-h-screen hidden md:block">
+            <div class="flex flex-col items-start p-6 pt-8 text-white min-h-screen">
+                <a href="/" class="flex items-center pb-8 mb-8 border-b border-gray-700 w-full">
+                    <h2 class="text-xl font-bold text-red-600 mt-3">DarckCar</h2>
+                </a>
+                <ul class="space-y-4 w-full">
+                    <li>
+                        <a href="#" class="flex items-center p-3 bg-red-600 text-white rounded-lg">
+                            <i class="bi-house text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Inicio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-speedometer2 text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Vehículos</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-car-front text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Seminuevos</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-shop text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Concesionarios</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-tools text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Servicios</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-journal-text text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Historias</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#formulario-compra" class="flex items-center p-3 text-white hover:bg-red-600 hover:bg-opacity-20 rounded-lg transition-colors">
+                            <i class="bi-file-earmark-text text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Formulario</span>
+                        </a>
+                    </li>
+                    <li class="pt-8">
+                        <a href="#" class="flex items-center p-3 bg-white text-red-600 font-bold text-center rounded-lg justify-center">
+                            <i class="bi-calculator text-lg mr-3"></i>
+                            <span class="hidden sm:inline">Cotizador Virtual</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </div>
 
-      <!-- Contenido principal -->
-      <main class="col py-3 px-4">
-        <header class="mb-4">
-          <h3 class="text-danger text-uppercase fs-5">Renueva las reglas</h3>
-        </header>
+        <!-- Contenido principal -->
+        <main class="flex-1 p-6 overflow-auto">
+            <header class="mb-6">
+                <h3 class="text-red-600 uppercase text-sm font-semibold">Renueva las reglas</h3>
+            </header>
 
-        <!-- Sección principal -->
-        <section class="p-5 mb-5 bg-dark rounded-4 shadow-lg border border-secondary border-opacity-25">
-          <div class="row align-items-center">
-            <div class="col-lg-7">
-              <h1 class="display-4 fw-bold text-white mb-3">Ferrari F80 😎</h1>
-              <p class="lead text-secondary">Compacto, moderno y versátil. El Ferrari F80 es ideal para moverte con
-                estilo y comodidad por la ciudad.</p>
-              <p class="fw-bold text-white">¡Ven y experimenta su espíritu urbano!</p>
-              <button class="btn btn-danger btn-lg mt-3 px-4">Más info</button>
-            </div>
-            <div class="col-lg-5 text-center mt-4 mt-lg-0">
-              <img src="img/Ferrari.png" alt="Ferrari F80" class="img-fluid rounded-3">
-            </div>
-          </div>
-        </section>
-
-        <!-- Sección de nuevos vehículos -->
-        <section class="mb-5">
-          <div class="d-flex justify-content-between align-items-center mb-4">
-            <h2 class="h3"><span class="text-danger">*</span> Recién Llegados</h2>
-            <button class="btn btn-outline-danger">Ver todos</button>
-          </div>
-
-          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
-            <div class="col">
-              <div class="card h-100 bg-dark text-white border-secondary shadow-sm position-relative">
-                <span class="badge bg-danger position-absolute top-0 start-0 m-2">Nuevo</span>
-                <div class="p-3 text-center">
-                  <img src="img/delorean.png" class="card-img-top rounded-3" alt="DeLorean DMC-12">
-                </div>
-                <div class="card-body text-center">
-                  <h5 class="card-title">DeLorean DMC-12</h5>
-                  <p class="card-text text-secondary">Delorean &lt; good</p>
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="card h-100 bg-dark text-white border-secondary shadow-sm position-relative">
-                <span class="badge bg-danger position-absolute top-0 start-0 m-2">Nuevo</span>
-                <div class="p-3 text-center">
-                  <img src="img/bugatti.png" class="card-img-top rounded-3" alt="Bugatti Chiron">
-                </div>
-                <div class="card-body text-center">
-                  <h5 class="card-title">Bugatti</h5>
-                  <p class="card-text text-secondary">SM</p>
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="card h-100 bg-dark text-white border-secondary shadow-sm position-relative">
-                <span class="badge bg-danger position-absolute top-0 start-0 m-2">Nuevo</span>
-                <div class="p-3 text-center">
-                  <img src="img/mercedes.png" class="card-img-top rounded-3" alt="Mercedes Benz">
-                </div>
-                <div class="card-body text-center">
-                  <h5 class="card-title">Mercedes</h5>
-                  <p class="card-text text-secondary">Mercedes &lt; Benz</p>
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="card h-100 bg-dark text-white border-secondary shadow-sm position-relative">
-                <span class="badge bg-danger position-absolute top-0 start-0 m-2">Nuevo</span>
-                <div class="p-3 text-center">
-                  <img src="img/aveo.png" class="card-img-top rounded-3" alt="Aveo">
-                </div>
-                <div class="card-body text-center">
-                  <h5 class="card-title">Aveo Family</h5>
-                  <p class="card-text text-secondary">Chevrolet &lt; Good</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="mt-5 text-center">
-            <p class="fw-bold fs-5 mb-4">NUESTRAS MARCAS:</p>
-            <div class="d-flex justify-content-center align-items-center flex-wrap gap-4">
-              <img src="img/lambo.png" alt="Lamborghini" class="opacity-50" style="width: 80px;">
-              <img src="img/logomercedez.png" alt="Mercedes Benz" class="opacity-50" style="width: 80px;">
-              <img src="img/bugatilogosi.png" alt="Bugatti" class="opacity-50" style="width: 80px;">
-              <img src="img/ferrarilogo.png" alt="Ferrari" class="opacity-50" style="width: 80px;">
-              <img src="img/Chevrolet-logo.png" alt="Chevrolet" class="opacity-50" style="width: 80px;">
-              <img src="img/Toyota-logo.png" alt="Toyota" class="opacity-50" style="width: 80px;">
-            </div>
-          </div>
-        </section>
-
-        <!-- Formulario de contacto en dos columnas -->
-        <section id="formulario-compra" class="p-5 bg-dark rounded-4 shadow-lg border-top border-danger border-4 mt-5">
-          <h2 class="text-center text-danger mb-2">Formulario de Interés de Compra</h2>
-          <p class="text-center text-secondary mb-4">Déjanos saber qué buscas y un asesor te contactará.</p>
-
-          <form action="enviar-formulario.php" method="POST" target="_blank">
-            <div class="row">
-              <!-- Columna 1: Datos de Contacto -->
-              <div class="col-lg-6">
-                <fieldset class="border border-secondary rounded-3 p-4 mb-4 h-100">
-                  <legend class="float-none w-auto px-3 fs-5 text-white">Datos de Contacto</legend>
-
-                  <div class="mb-3">
-                    <label for="nombre" class="form-label">Nombre Completo:</label>
-                    <input type="text" class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      id="nombre" name="nombre_cliente" required>
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="email" class="form-label">Correo Electrónico:</label>
-                    <input type="email" class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      id="email" name="email_cliente" required>
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="telefono" class="form-label">Teléfono:</label>
-                    <input type="tel" class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      id="telefono" name="telefono_cliente">
-                  </div>
-                  
-                  <div class="mb-3">
-                    <label for="direccion" class="form-label">Dirección:</label>
-                    <input type="text" class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      id="direccion" name="direccion_cliente">
-                  </div>
-                </fieldset>
-              </div>
-              
-              <!-- Columna 2: Preferencias del Vehículo -->
-              <div class="col-lg-6">
-                <fieldset class="border border-secondary rounded-3 p-4 mb-4 h-100">
-                  <legend class="float-none w-auto px-3 fs-5 text-white">Preferencias del Vehículo</legend>
-
-                  <div class="mb-3">
-                    <label for="tipo-vehiculo" class="form-label">Tipo de Vehículo:</label>
-                    <select class="form-select bg-secondary bg-opacity-25 text-white border-secondary" id="tipo-vehiculo"
-                      name="tipo_vehiculo">
-                      <option value="" class="text-dark">Seleccione una opción</option>
-                      <option value="sedan" class="text-dark">Sedán</option>
-                      <option value="suv" class="text-dark">SUV</option>
-                      <option value="hatchback" class="text-dark">Hatchback</option>
-                      <option value="deportivo" class="text-dark">Deportivo</option>
-                      <option value="camioneta" class="text-dark">Camioneta (Pick-up)</option>
-                      <option value="electrico" class="text-dark">Eléctrico / Híbrido</option>
-                    </select>
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="marca" class="form-label">Marca de Interés:</label>
-                    <input class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      list="marcas-disponibles" id="marca" name="marca_interes">
-                    <datalist id="marcas-disponibles">
-                      <option value="Ferrari">
-                      <option value="DeLorean">
-                      <option value="Bugatti">
-                      <option value="Mercedes-Benz">
-                      <option value="Chevrolet">
-                      <option value="Lamborghini">
-                      <option value="Toyota">
-                    </datalist>
-                  </div>
-
-                  <div class="mb-3">
-                    <p class="mb-2">Condición del Vehículo:</p>
-                    <div class="form-check form-check-inline">
-                      <input class="form-check-input" type="radio" id="condicion-nuevo" name="condicion" value="nuevo"
-                        checked>
-                      <label class="form-check-label" for="condicion-nuevo">Nuevo</label>
+            <!-- Sección principal -->
+            <section class="p-8 mb-8 bg-dark rounded-2xl shadow-lg border border-gray-700 border-opacity-25">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-7/12 mb-8 lg:mb-0">
+                        <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">Ferrari F80 😎</h1>
+                        <p class="text-lg text-gray-400 mb-4">Compacto, moderno y versátil. El Ferrari F80 es ideal para moverte con estilo y comodidad por la ciudad.</p>
+                        <p class="font-bold text-white mb-6">¡Ven y experimenta su espíritu urbano!</p>
+                        <button class="bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors">
+                            Más info
+                        </button>
                     </div>
-                    <div class="form-check form-check-inline">
-                      <input class="form-check-input" type="radio" id="condicion-seminuevo" name="condicion"
-                        value="seminuevo">
-                      <label class="form-check-label" for="condicion-seminuevo">Seminuevo</label>
+                    <div class="lg:w-5/12 text-center">
+                        <img src="img/Ferrari.png" alt="Ferrari F80" class="w-full max-w-md rounded-xl mx-auto">
                     </div>
-                  </div>
+                </div>
+            </section>
 
-                  <div class="mb-3">
-                    <label for="presupuesto" class="form-label">Presupuesto Aproximado (USD):</label>
-                    <input type="number" class="form-control bg-secondary bg-opacity-25 text-white border-secondary"
-                      id="presupuesto" name="presupuesto_max" min="10000" step="1000">
-                  </div>
-                </fieldset>
-              </div>
-            </div>
-            
-            <!-- Sección de Prioridades -->
-            <fieldset class="border border-secondary rounded-3 p-4 mb-4">
-              <legend class="float-none w-auto px-3 fs-5 text-white">Prioridades de Compra</legend>
-              
-              <div class="row">
-                <div class="col-md-4">
-                  <div class="mb-3">
-                    <label for="prioridad-rendimiento" class="form-label">Prioridad en Rendimiento (1=Baja, 5=Alta):</label>
-                    <input type="range" class="form-range" id="prioridad-rendimiento" name="prioridad_rendimiento" min="1"
-                      max="5" value="3">
-                    <div class="d-flex justify-content-between text-secondary">
-                      <small>1</small>
-                      <small>2</small>
-                      <small>3</small>
-                      <small>4</small>
-                      <small>5</small>
-                    </div>
-                  </div>
+            <!-- Sección de nuevos vehículos -->
+            <section class="mb-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-xl font-semibold"><span class="text-red-600">*</span> Recién Llegados</h2>
+                    <button class="border border-red-600 text-red-600 hover:bg-red-600 hover:text-white py-2 px-4 rounded-lg transition-colors">
+                        Ver todos
+                    </button>
                 </div>
-                
-                <div class="col-md-4">
-                  <div class="mb-3">
-                    <label for="prioridad-seguridad" class="form-label">Prioridad en Seguridad (1=Baja, 5=Alta):</label>
-                    <input type="range" class="form-range" id="prioridad-seguridad" name="prioridad_seguridad" min="1"
-                      max="5" value="3">
-                    <div class="d-flex justify-content-between text-secondary">
-                      <small>1</small>
-                      <small>2</small>
-                      <small>3</small>
-                      <small>4</small>
-                      <small>5</small>
-                    </div>
-                  </div>
-                </div>
-                
-                <div class="col-md-4">
-                  <div class="mb-3">
-                    <label for="prioridad-tecnologia" class="form-label">Prioridad en Tecnología (1=Baja, 5=Alta):</label>
-                    <input type="range" class="form-range" id="prioridad-tecnologia" name="prioridad_tecnologia" min="1"
-                      max="5" value="3">
-                    <div class="d-flex justify-content-between text-secondary">
-                      <small>1</small>
-                      <small>2</small>
-                      <small>3</small>
-                      <small>4</small>
-                      <small>5</small>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="mb-3">
-                <p class="mb-2">Método de Pago Principal:</p>
-                <div class="form-check form-check-inline">
-                  <input class="form-check-input" type="radio" id="pago-contado" name="metodo_pago" value="contado">
-                  <label class="form-check-label" for="pago-contado">Contado</label>
-                </div>
-                <div class="form-check form-check-inline">
-                  <input class="form-check-input" type="radio" id="pago-financiamiento" name="metodo_pago"
-                    value="financiamiento">
-                  <label class="form-check-label" for="pago-financiamiento">Crédito</label>
-                </div>
-              </div>
-            </fieldset>
-            
-            <!-- Comentarios adicionales -->
-            <fieldset class="border border-secondary rounded-3 p-4 mb-4">
-              <legend class="float-none w-auto px-3 fs-5 text-white">Información Adicional</legend>
-              
-              <div class="mb-3">
-                <label for="comentarios" class="form-label">Comentarios Adicionales:</label>
-                <textarea class="form-control bg-secondary bg-opacity-25 text-white border-secondary" id="comentarios"
-                  name="comentarios_adicionales" rows="4" placeholder="Cuéntanos cualquier detalle adicional que consideres importante..."></textarea>
-              </div>
-              
-              <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="newsletter" name="suscripcion_newsletter" checked>
-                <label class="form-check-label" for="newsletter">
-                  Deseo recibir información sobre nuevos vehículos y promociones
-                </label>
-              </div>
-            </fieldset>
 
-            <div class="d-grid gap-2 col-md-6 mx-auto">
-              <button type="submit" class="btn btn-danger btn-lg">Enviar Formulario</button>
-            </div>
-          </form>
-        </section>
-      </main>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Tarjeta 1 -->
+                    <div class="bg-dark text-white border border-gray-700 rounded-lg shadow-sm relative h-full">
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded">Nuevo</span>
+                        <div class="p-4 text-center">
+                            <img src="img/delorean.png" class="w-full rounded-lg" alt="DeLorean DMC-12">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="font-semibold mb-2">DeLorean DMC-12</h5>
+                            <p class="text-gray-400 text-sm">Delorean &lt; good</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2 -->
+                    <div class="bg-dark text-white border border-gray-700 rounded-lg shadow-sm relative h-full">
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded">Nuevo</span>
+                        <div class="p-4 text-center">
+                            <img src="img/bugatti.png" class="w-full rounded-lg" alt="Bugatti Chiron">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="font-semibold mb-2">Bugatti</h5>
+                            <p class="text-gray-400 text-sm">SM</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3 -->
+                    <div class="bg-dark text-white border border-gray-700 rounded-lg shadow-sm relative h-full">
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded">Nuevo</span>
+                        <div class="p-4 text-center">
+                            <img src="img/mercedes.png" class="w-full rounded-lg" alt="Mercedes Benz">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="font-semibold mb-2">Mercedes</h5>
+                            <p class="text-gray-400 text-sm">Mercedes &lt; Benz</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 4 -->
+                    <div class="bg-dark text-white border border-gray-700 rounded-lg shadow-sm relative h-full">
+                        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded">Nuevo</span>
+                        <div class="p-4 text-center">
+                            <img src="img/aveo.png" class="w-full rounded-lg" alt="Aveo">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="font-semibold mb-2">Aveo Family</h5>
+                            <p class="text-gray-400 text-sm">Chevrolet &lt; Good</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <p class="font-bold text-lg mb-6">NUESTRAS MARCAS:</p>
+                    <div class="flex justify-center items-center flex-wrap gap-8">
+                        <img src="img/lambo.png" alt="Lamborghini" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                        <img src="img/logomercedez.png" alt="Mercedes Benz" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                        <img src="img/bugatilogosi.png" alt="Bugatti" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                        <img src="img/ferrarilogo.png" alt="Ferrari" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                        <img src="img/Chevrolet-logo.png" alt="Chevrolet" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                        <img src="img/Toyota-logo.png" alt="Toyota" class="opacity-50 hover:opacity-100 w-20 transition-opacity">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Formulario de contacto en dos columnas -->
+            <section id="formulario-compra" class="p-8 bg-dark rounded-2xl shadow-lg border-t-4 border-red-600 mt-8">
+                <h2 class="text-center text-red-600 text-2xl mb-2">Formulario de Interés de Compra</h2>
+                <p class="text-center text-gray-400 mb-8">Déjanos saber qué buscas y un asesor te contactará.</p>
+
+                <form action="enviar-formulario.php" method="POST" target="_blank">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <!-- Columna 1: Datos de Contacto -->
+                        <fieldset class="border border-gray-700 rounded-xl p-6">
+                            <legend class="text-white text-lg font-semibold px-3">Datos de Contacto</legend>
+
+                            <div class="mb-4">
+                                <label for="nombre" class="block text-white mb-2">Nombre Completo:</label>
+                                <input type="text" class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="nombre" name="nombre_cliente" required>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="email" class="block text-white mb-2">Correo Electrónico:</label>
+                                <input type="email" class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="email" name="email_cliente" required>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="telefono" class="block text-white mb-2">Teléfono:</label>
+                                <input type="tel" class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="telefono" name="telefono_cliente">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="direccion" class="block text-white mb-2">Dirección:</label>
+                                <input type="text" class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="direccion" name="direccion_cliente">
+                            </div>
+                        </fieldset>
+                        
+                        <!-- Columna 2: Preferencias del Vehículo -->
+                        <fieldset class="border border-gray-700 rounded-xl p-6">
+                            <legend class="text-white text-lg font-semibold px-3">Preferencias del Vehículo</legend>
+
+                            <div class="mb-4">
+                                <label for="tipo-vehiculo" class="block text-white mb-2">Tipo de Vehículo:</label>
+                                <select class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="tipo-vehiculo" name="tipo_vehiculo">
+                                    <option value="" class="text-black">Seleccione una opción</option>
+                                    <option value="sedan" class="text-black">Sedán</option>
+                                    <option value="suv" class="text-black">SUV</option>
+                                    <option value="hatchback" class="text-black">Hatchback</option>
+                                    <option value="deportivo" class="text-black">Deportivo</option>
+                                    <option value="camioneta" class="text-black">Camioneta (Pick-up)</option>
+                                    <option value="electrico" class="text-black">Eléctrico / Híbrido</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="marca" class="block text-white mb-2">Marca de Interés:</label>
+                                <input class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    list="marcas-disponibles" id="marca" name="marca_interes">
+                                <datalist id="marcas-disponibles">
+                                    <option value="Ferrari">
+                                    <option value="DeLorean">
+                                    <option value="Bugatti">
+                                    <option value="Mercedes-Benz">
+                                    <option value="Chevrolet">
+                                    <option value="Lamborghini">
+                                    <option value="Toyota">
+                                </datalist>
+                            </div>
+
+                            <div class="mb-4">
+                                <p class="text-white mb-2">Condición del Vehículo:</p>
+                                <div class="flex space-x-4">
+                                    <label class="inline-flex items-center">
+                                        <input type="radio" class="form-radio text-red-600" name="condicion" value="nuevo" checked>
+                                        <span class="ml-2">Nuevo</span>
+                                    </label>
+                                    <label class="inline-flex items-center">
+                                        <input type="radio" class="form-radio text-red-600" name="condicion" value="seminuevo">
+                                        <span class="ml-2">Seminuevo</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="presupuesto" class="block text-white mb-2">Presupuesto Aproximado (USD):</label>
+                                <input type="number" class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600"
+                                    id="presupuesto" name="presupuesto_max" min="10000" step="1000">
+                            </div>
+                        </fieldset>
+                    </div>
+                    
+                    <!-- Sección de Prioridades -->
+                    <fieldset class="border border-gray-700 rounded-xl p-6 mt-6">
+                        <legend class="text-white text-lg font-semibold px-3">Prioridades de Compra</legend>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="mb-4">
+                                <label for="prioridad-rendimiento" class="block text-white mb-2">Prioridad en Rendimiento (1=Baja, 5=Alta):</label>
+                                <input type="range" class="w-full" id="prioridad-rendimiento" name="prioridad_rendimiento" min="1"
+                                    max="5" value="3">
+                                <div class="flex justify-between text-gray-400 text-sm mt-1">
+                                    <span>1</span>
+                                    <span>2</span>
+                                    <span>3</span>
+                                    <span>4</span>
+                                    <span>5</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="prioridad-seguridad" class="block text-white mb-2">Prioridad en Seguridad (1=Baja, 5=Alta):</label>
+                                <input type="range" class="w-full" id="prioridad-seguridad" name="prioridad_seguridad" min="1"
+                                    max="5" value="3">
+                                <div class="flex justify-between text-gray-400 text-sm mt-1">
+                                    <span>1</span>
+                                    <span>2</span>
+                                    <span>3</span>
+                                    <span>4</span>
+                                    <span>5</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="prioridad-tecnologia" class="block text-white mb-2">Prioridad en Tecnología (1=Baja, 5=Alta):</label>
+                                <input type="range" class="w-full" id="prioridad-tecnologia" name="prioridad_tecnologia" min="1"
+                                    max="5" value="3">
+                                <div class="flex justify-between text-gray-400 text-sm mt-1">
+                                    <span>1</span>
+                                    <span>2</span>
+                                    <span>3</span>
+                                    <span>4</span>
+                                    <span>5</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <p class="text-white mb-2">Método de Pago Principal:</p>
+                            <div class="flex space-x-4">
+                                <label class="inline-flex items-center">
+                                    <input type="radio" class="form-radio text-red-600" name="metodo_pago" value="contado">
+                                    <span class="ml-2">Contado</span>
+                                </label>
+                                <label class="inline-flex items-center">
+                                    <input type="radio" class="form-radio text-red-600" name="metodo_pago" value="financiamiento">
+                                    <span class="ml-2">Crédito</span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+                    
+                    <!-- Comentarios adicionales -->
+                    <fieldset class="border border-gray-700 rounded-xl p-6 mt-6">
+                        <legend class="text-white text-lg font-semibold px-3">Información Adicional</legend>
+                        
+                        <div class="mb-4">
+                            <label for="comentarios" class="block text-white mb-2">Comentarios Adicionales:</label>
+                            <textarea class="w-full bg-gray-800 bg-opacity-25 text-white border border-gray-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-600" 
+                                id="comentarios" name="comentarios_adicionales" rows="4" placeholder="Cuéntanos cualquier detalle adicional que consideres importante..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <input type="checkbox" class="form-checkbox text-red-600 rounded" id="newsletter" name="suscripcion_newsletter" checked>
+                            <label for="newsletter" class="ml-2 text-white">
+                                Deseo recibir información sobre nuevos vehículos y promociones
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="flex justify-center mt-8">
+                        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors w-full max-w-md">
+                            Enviar Formulario
+                        </button>
+                    </div>
+                </form>
+            </section>
+        </main>
     </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
 </body>
-
 </html>
